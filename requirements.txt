@@ -1,0 +1,10 @@
+dash>=2.18.0
+plotly>=5.24.0
+pandas>=2.2.0
+numpy>=1.26.0
+nycflights13>=0.0.3
+scipy>=1.11.0
+statsmodels>=0.14.0
+pandas-datareader>=0.10.0
+yfinance>=0.2.50
+gunicorn>=23.0.0

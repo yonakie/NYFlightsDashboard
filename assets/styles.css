@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap');
+
+:root {
+  --ink: #0f172a;
+  --paper: #f8fafc;
+  --panel: #ffffff;
+  --line: #d0d8e2;
+  --accent: #0b3c5d;
+  --accent2: #d9b310;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'IBM Plex Sans', sans-serif;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(11, 60, 93, 0.08), transparent 45%),
+    radial-gradient(circle at 95% 15%, rgba(217, 179, 16, 0.08), transparent 40%),
+    var(--paper);
+  color: var(--ink);
+}
+
+.page {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 20px 18px 40px;
+}
+
+.hero {
+  background: linear-gradient(140deg, #0b3c5d, #1d2731 72%);
+  color: #fff;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(13, 31, 45, 0.25);
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.9rem;
+}
+
+.controls-panel {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.control-item {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.control-item label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.kpi-row {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.kpi-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+
+.kpi-card h3 {
+  margin: 0;
+  font-size: 1.45rem;
+  font-family: 'Space Grotesk', sans-serif;
+  color: var(--accent);
+}
+
+.kpi-card p {
+  margin: 3px 0 0;
+  color: #475569;
+}
+
+.callout {
+  margin: 14px 0;
+  background: #fffbeb;
+  border-left: 4px solid var(--accent2);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+@media (max-width: 900px) {
+  .controls-panel {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .kpi-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .controls-panel,
+  .kpi-row {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+}
